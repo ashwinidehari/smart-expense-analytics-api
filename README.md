@@ -3,7 +3,7 @@
 A secure RESTful backend API built with Python, FastAPI, SQLAlchemy, JWT Authentication, and Groq AI for personal expense tracking, category-wise analytics, and AI-driven saving insights.
 
 ## Live API Documentation
-- Swagger UI: https://onrender.com
+- Swagger UI: https://smart-expense-analytics-api.onrender.com
 
 ## Key Features
 - User Authentication & Security: Secure user signup with bcrypt password hashing and OAuth2 JWT token login.
